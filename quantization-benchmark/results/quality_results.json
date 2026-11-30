@@ -1,0 +1,22 @@
+{
+  "BF16": {
+    "ppl": 7.1977,
+    "golden_winrate": null
+  },
+  "GPTQ-INT8": {
+    "ppl": 7.2044,
+    "golden_winrate": 0.7
+  },
+  "GPTQ-INT4": {
+    "ppl": 7.6839,
+    "golden_winrate": 0.4
+  },
+  "AWQ-INT4": {
+    "ppl": 7.504,
+    "golden_winrate": 0.45
+  },
+  "AutoRound-INT4": {
+    "ppl": 7.6142,
+    "golden_winrate": 0.4
+  }
+}
